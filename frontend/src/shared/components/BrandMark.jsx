@@ -3,10 +3,9 @@ import React from 'react';
 export function BrandMark({size = 22}) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M5 10h14l-1.5 9h-11z" fill="currentColor" />
-      <path d="M5.5 10l-.7-2h14.4l-.7 2z" fill="currentColor" />
-      <path d="M12 7c0-3 2-4.5 5-5 -0.3 3-2 4.5-5 5z" fill="currentColor" opacity="0.7" />
-      <path d="M12 7c0-3-2-4.5-5-5 0.3 3 2 4.5 5 5z" fill="currentColor" opacity="0.5" />
+      <path d="M2.7 8.4L21.3 8.4L19.35 21.9L4.65 21.9Z" fill="currentColor" />
+      <path d="M3.9 8.4L2.7 5.4L21.3 5.4L20.1 8.4Z" fill="currentColor" />
+      <path d="M12 6.3c0-3.6 2.55-5.7 6-6.45-0.3 3.6-2.55 5.7-6 6.45z" fill="currentColor" />
     </svg>
   );
 }
